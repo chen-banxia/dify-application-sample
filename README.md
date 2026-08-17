@@ -1,3 +1,5 @@
+
+
 # 我的AI工坊 🤖
 
 一个精美的AI智能体展示平台，基于Vue 3 + Element Plus构建，提供响应式设计和现代化的用户界面。
@@ -5,7 +7,7 @@
 ![Vue 3](https://img.shields.io/badge/Vue-3.4+-4FC08D?style=flat&logo=vue.js&logoColor=white)
 ![Element Plus](https://img.shields.io/badge/Element%20Plus-2.10+-409EFF?style=flat&logo=element&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-5.3+-646CFF?style=flat&logo=vite&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green.svg)
+![License](https://img.shields.io/badge/License-MIT-green.svg?style=flat)
 
 ## ✨ 特性
 
@@ -41,7 +43,7 @@ npm install
 npm run dev
 ```
 
-访问 [http://localhost:5173](http://localhost:5173) 查看项目。
+访问 [http://localhost:83](http://localhost:83) 查看项目。
 
 ## 📦 构建与部署
 
